@@ -24,7 +24,7 @@ If you're interested in discussing the list in some offline capacity, get in tou
 
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc) ⭐ 4,476 | 🐛 29 | 🌐 JavaScript | 📅 2026-12-01*
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc) ⭐ 4,477 | 🐛 28 | 🌐 JavaScript | 📅 2026-12-01*
 
 * [Definitions](#definitions)
 * [Generic Repositories](#generic-repositories)
@@ -113,13 +113,13 @@ Tools which are built for these languages are not included (unless relevant for 
 
 This list is particularly good at one thing; showing the kinds of tools that exist in the field, generically. However, for in depth research into a specific language or tool suite, it does not perform exceptionally well. For instance, listing all of the [Firefox language packs](https://addons.mozilla.org/eu/firefox/language-tools/) or [Apertium language modules](https://github.com/apertium/apertium-languages) ⭐ 40 | 🐛 4 | 📅 2021-05-27 for each low resource language would be unhelpful, as would be including all of the tools available for Basque noted in the [ACL Wiki](https://aclweb.org/aclwiki/Resources_for_Basque), which would mainly mean cataloguing tools through the [IXA group](http://ixa.si.ehu.es/produktuak?language=en), some of which are open source, and some are not. Instead, view this list as a starting point for more research.
 
-Looking for resources for code languages? Take a look at [the awesome lists collection](https://github.com/sindresorhus/awesome) ⭐ 545,698 | 🐛 102 | 📅 2026-09-02.
+Looking for resources for code languages? Take a look at [the awesome lists collection](https://github.com/sindresorhus/awesome) ⭐ 546,443 | 🐛 102 | 📅 2026-09-02.
 
 ## Generic Repositories
 
-* [NLTK](https://github.com/nltk/nltk) ⭐ 14,775 | 🐛 247 | 🌐 Python | 📅 2026-11-28 - *Python* Natural Language Tool Kit. NLTK Source <http://www.nltk.org/>.
+* [NLTK](https://github.com/nltk/nltk) ⭐ 14,776 | 🐛 248 | 🌐 Python | 📅 2026-11-28 - *Python* Natural Language Tool Kit. NLTK Source <http://www.nltk.org/>.
 * [Indic NLP Library](https://github.com/anoopkunchukuttan/indic_nlp_library) ⭐ 654 | 🐛 35 | 🌐 Python | 📅 2024-06-07 - Python library for common text processing and NLP tasks in Indian languages including tokenization, normalization, and transliteration.
-* [IndicTrans2](https://github.com/AI4Bharat/IndicTrans2) ⭐ 501 | 🐛 17 | 🌐 Python | 📅 2025-10-03 - Open-source translation models for all 22 scheduled languages of India.
+* [IndicTrans2](https://github.com/AI4Bharat/IndicTrans2) ⭐ 502 | 🐛 17 | 🌐 Python | 📅 2025-10-03 - Open-source translation models for all 22 scheduled languages of India.
 * [CorpusTools](https://github.com/PhonologicalCorpusTools/CorpusTools) ⭐ 125 | 🐛 118 | 🌐 Python | 📅 2025-05-24 - Phonological CorpusTools <http://phonologicalcorpustools.github.io/CorpusTools/>.
 * [iLanguage](https://github.com/iLanguage/iLanguage) ⭐ 22 | 🐛 5 | 🌐 JavaScript | 📅 2017-11-28 - A semi-unsupervised language independent morphological analyzer useful for stemming unknown language text, or getting a rough estimate of possible parses for morphemes in a word. Input: a corpus. Uses compression, maximum entropy and fieldlinguistics.
 * [Apertium](http://apertium.org/) - A free/open-source machine translation platform, initially aimed at related-language pairs but expanded to deal with more divergent language pairs (Wikipedia-like army of other MT linguists). Wikipedia has a [list](https://en.wikipedia.org/wiki/Apertium) of all language pairs.
@@ -136,20 +136,20 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 
 ### Software
 
-* [Tesseract.js](https://github.com/naptha/tesseract.js) ⭐ 38,880 | 🐛 67 | 🌐 JavaScript | 📅 2026-05-17 - Pure Javascript OCR for 62 Languages 📖🎉🖥 <http://tesseract.projectnaptha.com/>.
+* [Tesseract.js](https://github.com/naptha/tesseract.js) ⭐ 38,883 | 🐛 66 | 🌐 JavaScript | 📅 2026-05-17 - Pure Javascript OCR for 62 Languages 📖🎉🖥 <http://tesseract.projectnaptha.com/>.
 * [fastText](https://github.com/facebookresearch/fastText) ⚠️ Archived - Library for fast text representation and classification.
-* [NLTK](https://github.com/nltk/nltk) ⭐ 14,775 | 🐛 247 | 🌐 Python | 📅 2026-11-28 - *Python* Natural Language Tool Kit. NLTK Source <http://www.nltk.org/>.
+* [NLTK](https://github.com/nltk/nltk) ⭐ 14,776 | 🐛 248 | 🌐 Python | 📅 2026-11-28 - *Python* Natural Language Tool Kit. NLTK Source <http://www.nltk.org/>.
 * [Natural](https://github.com/NaturalNode/natural) ⭐ 10,884 | 🐛 90 | 🌐 JavaScript | 📅 2026-10-26 - *Javascript* general natural language facilities for node.
-* [wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) ⭐ 10,487 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24 - Navigable waveform built on Web Audio and Canvas <https://wavesurfer-js.org/> (Also has an ELAN plugin).
-* [Stanford CoreNLP](https://github.com/stanfordnlp/CoreNLP) ⭐ 10,128 | 🐛 197 | 🌐 Java | 📅 2026-11-29 - Stanford CoreNLP: A Java suite of core NLP tools. <https://stanfordnlp.github.io/CoreNLP/>.
-* [stanza](https://github.com/stanfordnlp/stanza) ⭐ 7,925 | 🐛 104 | 🌐 Python | 📅 2026-12-01 - Stanford NLP group's shared Python tools.
+* [wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) ⭐ 10,491 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-02 - Navigable waveform built on Web Audio and Canvas <https://wavesurfer-js.org/> (Also has an ELAN plugin).
+* [Stanford CoreNLP](https://github.com/stanfordnlp/CoreNLP) ⭐ 10,130 | 🐛 197 | 🌐 Java | 📅 2026-11-29 - Stanford CoreNLP: A Java suite of core NLP tools. <https://stanfordnlp.github.io/CoreNLP/>.
+* [stanza](https://github.com/stanfordnlp/stanza) ⭐ 7,926 | 🐛 104 | 🌐 Python | 📅 2026-12-02 - Stanford NLP group's shared Python tools.
 * [Franc](https://github.com/wooorm/franc) ⭐ 4,425 | 🐛 7 | 🌐 JavaScript | 📅 2024-06-12 - Natural language detection <https://wooorm.com/franc/>.
-* [hunspell](https://github.com/hunspell/hunspell) ⭐ 2,630 | 🐛 81 | 🌐 C++ | 📅 2026-11-21 - Spell checker and morphological analyzer library and program designed for languages with rich morphology and complex word compounding or character encoding.
+* [hunspell](https://github.com/hunspell/hunspell) ⭐ 2,633 | 🐛 83 | 🌐 C++ | 📅 2026-11-21 - Spell checker and morphological analyzer library and program designed for languages with rich morphology and complex word compounding or character encoding.
 * [langid.py](https://github.com/saffsd/langid.py) ⭐ 2,463 | 🐛 27 | 🌐 Python | 📅 2020-01-01 - Stand-alone language identification system.
 * [Gaia](https://github.com/mozilla-b2g/gaia) ⚠️ Archived - Gaia is a HTML5-based Phone UI for the Boot 2 Gecko Project. NOTE: For details of what branches are used for what releases, see [the wiki](https://wiki.mozilla.org/B2G). If you're interested in setting up a keyboard in new language, see [this](https://developer.mozilla.org/en-US/docs/Archive/B2G_OS/Developing_Gaia/Customizing_the_keyboard).
 * [mosesdecoder](https://github.com/moses-smt/mosesdecoder) ⭐ 1,624 | 🐛 7 | 🌐 Roff | 📅 2025-03-28 - Moses, the machine translation system.
 * [OpenNLP](https://github.com/apache/opennlp) ⭐ 1,606 | 🐛 87 | 🌐 Java | 📅 2026-12-01 - The Apache OpenNLP library is a machine learning based toolkit for the processing of natural language text. [Website](https://opennlp.apache.org).
-* [dataverse](https://github.com/IQSS/dataverse) ⭐ 1,081 | 🐛 1,094 | 🌐 Java | 📅 2026-11-30 - A data repository framework to share and publish research data.
+* [dataverse](https://github.com/IQSS/dataverse) ⭐ 1,081 | 🐛 1,089 | 🌐 Java | 📅 2026-12-02 - A data repository framework to share and publish research data.
 * [l20n.js](https://github.com/l20n/l20n.js) ⚠️ Archived - L20n reinvents software localization. Users should be able to benefit from the entire expressive power of natural languages. L20n keeps simple things simple, and at the same time makes complex things possible. This is the JavaScript implementation of L20n. <http://l20n.org>.
 * [epitran](https://github.com/dmort27/epitran) ⭐ 844 | 🐛 38 | 🌐 Python | 📅 2026-10-08 - Grapheme to Phoneme conversion (G2P) for many low-resource languages.
 * [fast\_align](https://github.com/clab/fast_align) ⭐ 769 | 🐛 39 | 🌐 C++ | 📅 2022-07-19 - Simple, fast unsupervised word aligner.
@@ -158,7 +158,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 * [enchant](https://github.com/AbiWord/enchant) ⭐ 404 | 🐛 22 | 🌐 Vala | 📅 2026-11-26 - enchant spellchecking library <https://abiword.github.io/enchant/>.
 * [wikipron](https://github.com/CUNY-CL/wikipron) ⭐ 379 | 🐛 8 | 🌐 Python | 📅 2026-11-27 -- retrives IPA pronunciations for Wiktionary entries
 * [long-press](https://github.com/quentint/long-press) ⚠️ Archived - jQuery plugin to ease the writing of accented or rare characters. <http://toki-woki.net/lab/long-press/>.
-* [UniversalDependencies docs](https://github.com/UniversalDependencies/docs) ⭐ 297 | 🐛 104 | 🌐 HTML | 📅 2026-11-30 - Universal Dependencies online documentation <http://universaldependencies.org/docs/>.
+* [UniversalDependencies docs](https://github.com/UniversalDependencies/docs) ⭐ 297 | 🐛 105 | 🌐 HTML | 📅 2026-11-30 - Universal Dependencies online documentation <http://universaldependencies.org/docs/>.
 * [giza-pp](https://github.com/moses-smt/giza-pp) ⭐ 275 | 🐛 7 | 🌐 C++ | 📅 2026-08-31 - GIZA++ is a statistical machine translation toolkit that is used to train IBM Models 1-5 and an HMM word alignment model. This package also contains the source for the mkcls tool which generates the word classes necessary for training some of the alignment models.
 * [xdxf\_makedict](https://github.com/soshial/xdxf_makedict) ⭐ 250 | 🐛 12 | 📅 2024-05-20 - XDXF dictionary format and "makedict" dictionary converting software (official repository).
 * [GlotLID](https://github.com/cisnlp/GlotLID) ⭐ 229 | 🐛 4 | 🌐 Python | 📅 2026-11-09 - Fasttext language identification with support for more than 2000 labels.
@@ -170,23 +170,23 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 * [Lingpy](https://github.com/lingpy/lingpy) ⭐ 150 | 🐛 37 | 🌐 Python | 📅 2026-10-29 - LingPy: Python library for quantitative tasks in historical linguistics <http://lingpy.org>.
 * [clam](https://github.com/proycon/clam) ⭐ 139 | 🐛 16 | 🌐 Python | 📅 2026-12-01 - Computational Linguistics Application Mediator -- Quickly turn NLP applications into RESTful webservices with a web-application front-end. You provide a specification of your command line application, its input, output and parameters, and CLAM wraps around your application to form a fully fledged RESTful webservice.
 * [CorpusTools](https://github.com/PhonologicalCorpusTools/CorpusTools) ⭐ 125 | 🐛 118 | 🌐 Python | 📅 2025-05-24 - Phonological CorpusTools <http://phonologicalcorpustools.github.io/CorpusTools/>.
-* [FieldWorks](https://github.com/sillsdev/FieldWorks) ⭐ 111 | 🐛 10 | 🌐 C# | 📅 2026-11-25 - FieldWorks is a suite of software tools for language and cultural data, with support for complex scripts. <https://software.sil.org/fieldworks/> FieldWorks Language Explorer (or FLEx, for short) is designed to help field linguists perform many common language documentation and analysis tasks. It can help you: elicit and record lexical information, create dictionaries, interlinearize texts, analyze discourse features, study morphology.
+* [FieldWorks](https://github.com/sillsdev/FieldWorks) ⭐ 111 | 🐛 17 | 🌐 C# | 📅 2026-12-02 - FieldWorks is a suite of software tools for language and cultural data, with support for complex scripts. <https://software.sil.org/fieldworks/> FieldWorks Language Explorer (or FLEx, for short) is designed to help field linguists perform many common language documentation and analysis tasks. It can help you: elicit and record lexical information, create dictionaries, interlinearize texts, analyze discourse features, study morphology.
 * [mukurtucms](https://github.com/MukurtuCMS/mukurtucms) ⭐ 97 | 🐛 108 | 🌐 PHP | 📅 2026-11-06 - The Mukurtu Content Management System (CMS) is an Internet- based platform designed to enable archiving of digital cultural resources
 * [pyDelphin](https://github.com/delph-in/pydelphin) ⭐ 92 | 🐛 15 | 🌐 Python | 📅 2026-03-31 - Python libraries for DELPH-IN (Friendly Fork).
-* [icu-dotnet](https://github.com/sillsdev/icu-dotnet) ⭐ 82 | 🐛 12 | 🌐 C# | 📅 2026-11-30 - C# wrapper for ICU4C.
+* [icu-dotnet](https://github.com/sillsdev/icu-dotnet) ⭐ 82 | 🐛 12 | 🌐 C# | 📅 2026-12-02 - C# wrapper for ICU4C.
 * [liblevenshtein](https://github.com/universal-automata/liblevenshtein) ⭐ 68 | 🐛 13 | 📅 2020-10-19 - A library for generating Finite State Transducers based on Levenshtein Automata.
-* [giellakbd-ios](https://github.com/divvun/giellakbd-ios) ⭐ 61 | 🐛 40 | 🌐 Swift | 📅 2026-12-01 - An open source reimplementation of Apple's native iOS keyboard with a specific focus on support for localised keyboards. Used by [kbdgen](https://github.com/divvun/kbdgen) ⭐ 25 | 🐛 16 | 🌐 Rust | 📅 2026-11-19 (see elsewhere on this page).
+* [giellakbd-ios](https://github.com/divvun/giellakbd-ios) ⭐ 61 | 🐛 39 | 🌐 Swift | 📅 2026-12-02 - An open source reimplementation of Apple's native iOS keyboard with a specific focus on support for localised keyboards. Used by [kbdgen](https://github.com/divvun/kbdgen) ⭐ 25 | 🐛 16 | 🌐 Rust | 📅 2026-12-01 (see elsewhere on this page).
 * [wikt2dict](https://github.com/juditacs/wikt2dict) ⭐ 54 | 🐛 5 | 🌐 Python | 📅 2022-08-17 - Wiktionary parser tool for many language editions.
 * [discoursegraphs](https://github.com/arne-cl/discoursegraphs) ⭐ 51 | 🐛 49 | 🌐 Python | 📅 2025-11-14 - Python-based tool to convert and merge multilayer annotated linguistic data.
 * [RBGParser](https://github.com/taolei87/RBGParser) ⭐ 47 | 🐛 1 | 🌐 Java | 📅 2016-01-25 - Graph-based Dependency Parser.
-* [libpalaso](https://github.com/sillsdev/libpalaso) ⭐ 46 | 🐛 36 | 🌐 C# | 📅 2026-11-30 - Palaso Library: A set of .Net libraries useful for developers of Language Software.
+* [libpalaso](https://github.com/sillsdev/libpalaso) ⭐ 46 | 🐛 36 | 🌐 C# | 📅 2026-12-01 - Palaso Library: A set of .Net libraries useful for developers of Language Software.
 * [mythes](https://github.com/hunspell/mythes) ⭐ 45 | 🐛 0 | 🌐 C++ | 📅 2026-11-06 - MyThes is a simple thesaurus that uses a structured text data file and an index file with binary search to lookup words and phrases and return information on part of speech, meanings, and synonyms.
 * [SyllabiPy](https://github.com/henchc/syllabipy) ⭐ 45 | 🐛 1 | 🌐 Python | 📅 2022-12-25 - Python interface for universal syllabification algorithms
-* [BloomDesktop](https://github.com/BloomBooks/BloomDesktop) ⭐ 43 | 🐛 92 | 🌐 TypeScript | 📅 2026-12-01 - Bloom Desktop is a hybrid c#/javascript/html/css Windows application that dramatically "lowers the bar" for language communities who want books in their own languages. Bloom delivers a low-training, high-output system where mother tongue speakers and their advocates work together to foster both community authorship and access to external materia… <https://bloomlibrary.org/>.
+* [BloomDesktop](https://github.com/BloomBooks/BloomDesktop) ⭐ 43 | 🐛 98 | 🌐 TypeScript | 📅 2026-12-02 - Bloom Desktop is a hybrid c#/javascript/html/css Windows application that dramatically "lowers the bar" for language communities who want books in their own languages. Bloom delivers a low-training, high-output system where mother tongue speakers and their advocates work together to foster both community authorship and access to external materia… <https://bloomlibrary.org/>.
 * [4lang](https://github.com/kornai/4lang) ⭐ 42 | 🐛 52 | 🌐 Python | 📅 2024-04-04 - Concept dictionary using Eilenberg machines.
-* [Machine](https://github.com/sillsdev/machine) ⭐ 29 | 🐛 84 | 🌐 C# | 📅 2026-11-30 - Machine is a natural language processing library for .NET that is focused on providing tools for processing resource-poor languages (used by FLEx).
+* [Machine](https://github.com/sillsdev/machine) ⭐ 29 | 🐛 86 | 🌐 C# | 📅 2026-12-02 - Machine is a natural language processing library for .NET that is focused on providing tools for processing resource-poor languages (used by FLEx).
 * [TECkit](https://github.com/silnrsi/teckit) ⭐ 26 | 🐛 3 | 🌐 C | 📅 2026-09-17 - A Text Encoding Conversion toolkit.
-* [kbdgen](https://github.com/divvun/kbdgen) ⭐ 25 | 🐛 16 | 🌐 Rust | 📅 2026-11-19 - Generate keyboards and keyboard layouts for Windows, macOS, X11, iOS, Android and Chrome, from a single, simple yaml file. Also registers languages unknown to Windows, so that after installation, there is a correct and robust association between the designated BCP 47 code (including full support for ISO 639-3) and installed language tools such as keyboards, spelling checkers and other tools.
+* [kbdgen](https://github.com/divvun/kbdgen) ⭐ 25 | 🐛 16 | 🌐 Rust | 📅 2026-12-01 - Generate keyboards and keyboard layouts for Windows, macOS, X11, iOS, Android and Chrome, from a single, simple yaml file. Also registers languages unknown to Windows, so that after installation, there is a correct and robust association between the designated BCP 47 code (including full support for ISO 639-3) and installed language tools such as keyboards, spelling checkers and other tools.
 * [pepper](https://github.com/korpling/pepper) ⭐ 25 | 🐛 38 | 🌐 XSLT | 📅 2025-01-03 - Pepper is a pluggable, Java-based, open source converter framework for linguistic data.
 * [Cog](https://github.com/sillsdev/cog) ⭐ 24 | 🐛 29 | 🌐 C# | 📅 2023-10-13 - Cog is a tool for comparing languages using lexicostatistics and comparative linguistics techniques. It can be used to automate much of the process of comparing word lists from different language varieties. <http://sillsdev.github.io/cog/>.
 * [hundict](https://github.com/zseder/hundict) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2014-07-03 - bilingual dictionary extractor from parallel corpora.
@@ -195,7 +195,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 * [alignment-with-openfst](https://github.com/ldmt-muri/alignment-with-openfst) ⭐ 21 | 🐛 63 | 🌐 C++ | 📅 2016-12-09 - This is an implementation of the CRF autoencoder framework for four tasks: bitext word alignment, part-of-speech tagging, code switching, dependency parsing.
 * [huntag](https://github.com/recski/HunTag) ⭐ 21 | 🐛 6 | 🌐 Python | 📅 2016-01-18 - a sequential tagger for NLP using Maximum Entropy Learning and Hidden Markov Models.
 * [Lex4All](https://github.com/lex4all/lex4all) ⭐ 21 | 🐛 6 | 🌐 C# | 📅 2020-07-14 - pronunciation LEXicons for Any Low-resource Language <http://lex4all.github.io/lex4all/>.
-* [nabu](https://github.com/nabu-catalog/nabu) ⭐ 21 | 🐛 3 | 🌐 Ruby | 📅 2026-11-19 - nabu is a digital media item management system that provides a catalog of audio and video items, metadata for these items, and information about the workflow status of the items. [www.paradisec.org.au](http://www.paradisec.org.au)
+* [nabu](https://github.com/nabu-catalog/nabu) ⭐ 21 | 🐛 4 | 🌐 Ruby | 📅 2026-11-19 - nabu is a digital media item management system that provides a catalog of audio and video items, metadata for these items, and information about the workflow status of the items. [www.paradisec.org.au](http://www.paradisec.org.au)
 * [pressagio](https://github.com/cidles/pressagio) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2019-11-18 - Pressagio is a library that predicts text based on n-gram models. For example, you can send a string and the library will return the most likely word completions for the last token in the string.
 * [bible-corpus-tools](https://github.com/christos-c/bible-corpus-tools) ⭐ 18 | 🐛 0 | 🌐 Java | 📅 2022-10-10 - A collection of tools for reading/processing the multilingual Bible corpus.
 * [CTK](https://github.com/LowResourceLanguages/champollion) ⭐ 18 | 🐛 0 | 🌐 Perl | 📅 2016-03-14 - Built around LDC's champollion sentence aligner kernel, Champollion Tool Kit (CTK) aims to providing ready-to-use parallel text sentence alignment tools for as many language pairs as possible. (Original project is on SourceForge: <http://champollion.sourceforge.net>).
@@ -205,7 +205,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 * [Salt](https://github.com/korpling/salt) ⭐ 15 | 🐛 72 | 🌐 XSLT | 📅 2023-03-27 - A graph-based model to store and manipulate linguistic data.
 * [twitter\_langid](https://github.com/ajaech/twitter_langid) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2017-01-18 - A hierarchical character-word neural network for language identification.
 * [divvunspell](https://github.com/divvun/divvunspell) ⭐ 14 | 🐛 9 | 🌐 Rust | 📅 2026-11-17 - `hfst-ospell` (below) rewritten in Rust, for robust concurrency and memory management. Is in practical use about 10x faster than `hfst-ospell`. It uses the same zhfst files as `hfst-ospell`, which are available for all languages in the [GiellaLT](https://github.com/giellalt/) GitHub org (see below).
-* [giellakbd-android](https://github.com/divvun/giellakbd-android) ⭐ 14 | 🐛 23 | 🌐 Java | 📅 2026-11-17 - A fork of LatinIME (by Google for Android), targeting marginalised languages that also deserve first-class status on mobile operating systems. Used by [kbdgen](https://github.com/divvun/kbdgen) ⭐ 25 | 🐛 16 | 🌐 Rust | 📅 2026-11-19 (see elsewhere on this page).
+* [giellakbd-android](https://github.com/divvun/giellakbd-android) ⭐ 14 | 🐛 23 | 🌐 Java | 📅 2026-11-17 - A fork of LatinIME (by Google for Android), targeting marginalised languages that also deserve first-class status on mobile operating systems. Used by [kbdgen](https://github.com/divvun/kbdgen) ⭐ 25 | 🐛 16 | 🌐 Rust | 📅 2026-12-01 (see elsewhere on this page).
 * [TexNLP](https://github.com/utcompling/texnlp) ⭐ 14 | 🐛 0 | 🌐 Java | 📅 2012-01-14 - TexNLP: Texas Natural Language Processing tools.
 * [hfst-optimized-lookup](https://github.com/hfst/hfst-optimized-lookup) ⭐ 13 | 🐛 13 | 🌐 C++ | 📅 2018-02-27 - HFST optimized-lookup standalone library and command line tool.
 * [nplm](https://github.com/moses-smt/nplm) ⭐ 13 | 🐛 0 | 🌐 C++ | 📅 2015-09-03 - Fork of <https://nlg.isi.edu/software/nplm/> with some efficiency tweaks and adaptation for use in mosesdecoder.
@@ -223,13 +223,13 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 * [SegParser](https://github.com/yuanzh/SegParser) ⭐ 9 | 🐛 0 | 🌐 C++ | 📅 2015-11-29 - Randomized Greedy algorithm for joint segmentation, POS tagging and dependency parsing.
 * [ToolsForFieldLinguistics](https://github.com/cesine/ToolsForFieldLinguistics) ⭐ 9 | 🐛 2 | 🌐 JavaScript | 📅 2026-07-23 - A collection of scripts and recipes for linguistics.
 * [webcorpus](https://github.com/zseder/webcorpus) ⭐ 9 | 🐛 3 | 🌐 C++ | 📅 2015-03-30 - This project is a collection of scripts and programs for creating a webcorpus from crawled data.
-* [divvun-keyboard](https://github.com/divvun/divvun-keyboard) ⭐ 8 | 🐛 8 | 📅 2026-11-27 - keyboard apps for iOS and Android with keyboard layouts for indigenous and minority languages
+* [divvun-keyboard](https://github.com/divvun/divvun-keyboard) ⭐ 8 | 🐛 8 | 📅 2026-12-02 - keyboard apps for iOS and Android with keyboard layouts for indigenous and minority languages
 * [FwDocumentation](https://github.com/sillsdev/FwDocumentation) ⭐ 8 | 🐛 0 | 🌐 HTML | 📅 2026-08-13 - Developer documentation for FieldWorks (software tools for language and cultural data, with support for complex scripts).
 * [gv-crawl](https://github.com/vchahun/gv-crawl) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2014-10-20 - Global Voices bitext crawler for creating parallel corpora.
 * [old-pyramid](https://github.com/dativebase/old-pyramid) ⭐ 8 | 🐛 18 | 🌐 Python | 📅 2023-05-23 - Online Linguistic Database migrated to the Pyramid framework.
 * [ops-devbox](https://github.com/sillsdev/ops-devbox) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2023-06-13 - Ansible playbook for a (linux) developer machine.
 * [panlex-tools](https://github.com/longnow/panlex-tools) ⭐ 8 | 🐛 5 | 🌐 Python | 📅 2022-12-08 - This package contains scripts to transform lexical resources into a format suitable for importing into PanLex. Documentation may be found at <https://dev.panlex.org>.
-* [SayMore](https://software.sil.org/saymore/) - A tool for making common Language Documentation tasks such as keeping all the resulting files and meta data organized, converting files to archive formats, and transcription. [Source](https://github.com/sillsdev/saymore) ⭐ 8 | 🐛 13 | 🌐 C# | 📅 2026-11-21.
+* [SayMore](https://software.sil.org/saymore/) - A tool for making common Language Documentation tasks such as keeping all the resulting files and meta data organized, converting files to archive formats, and transcription. [Source](https://github.com/sillsdev/saymore) ⭐ 8 | 🐛 11 | 🌐 C# | 📅 2026-12-02.
 * [exsite9](https://github.com/IntersectAustralia/exsite9) ⚠️ Archived - ExSite9 is a desktop application that was built to facilitate researchers easily and quickly tagging their data files with descriptive metadata and subsequently packaging their data files and associated metadata ready for submission to a repository. ExSite9 also allows for the structural organisation of said files within actually moving their physical location on your local file storage; allowing you to correctly organise your files and metadata ready for packaging.
 * [interpretable\_dialect\_classifier](https://github.com/ruoyuxie/interpretable_dialect_classifier) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2025-10-22 - Extracts distinguishing lexical features across dialects (Mandarin, Italian, Low Saxon) via interpretable dialect classifiers (NAACL 2024).
 * [MacVoikko](https://github.com/bnavetta/MacVoikko) ⭐ 7 | 🐛 0 | 🌐 Objective-C | 📅 2015-01-08 - An OS X spelling server based on Voikko.
@@ -240,7 +240,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 * [TeraDict](https://github.com/longnow/TeraDict) ⭐ 6 | 🐛 1 | 🌐 JavaScript | 📅 2019-05-03 - Translate English words into hundreds of languages!.
 * [Toney](https://github.com/langtech/toney) ⭐ 6 | 🐛 12 | 🌐 C++ | 📅 2014-09-21 - Tone Classification Software.
 * [Tsammalex data](https://github.com/clld/tsammalex-data) ⭐ 6 | 🐛 12 | 🌐 TeX | 📅 2018-06-25 - [Tsammalex](https://tsammalex.clld.org) is a multilingual lexical database on plants and animals.
-* [chorus](https://github.com/sillsdev/chorus) ⭐ 5 | 🐛 26 | 🌐 C# | 📅 2026-11-30 - A version control system designed to enable workflows appropriate for typical language development teams who are geographically distributed.
+* [chorus](https://github.com/sillsdev/chorus) ⭐ 5 | 🐛 26 | 🌐 C# | 📅 2026-12-01 - A version control system designed to enable workflows appropriate for typical language development teams who are geographically distributed.
 * [ELDER: Endangered Language Data Electronic Repository](https://github.com/elderonline/ELDER) ⭐ 5 | 🐛 4 | 🌐 PHP | 📅 2011-12-12 - Endangered Language Data Electronic Repository: A web-based ontologically-compliant collaborative linguistic data cataloguing tool.
 * [grind](https://github.com/sillsdev/grind) ⭐ 5 | 🐛 2 | 🌐 C++ | 📅 2020-07-09 - An InDesign 5.5 plug-in designed allow graphite enabled smart fonts to be used in Adobe InDesign. This project integrates SIL's Graphite 2 smart font technology with our own implementation of a paragraph composer plugin.
 * [Make-extensions](https://github.com/kscanne/make-extensions) ⭐ 5 | 🐛 0 | 🌐 Shell | 📅 2017-12-04 - Scripts for generating hunspell spellchecking extensions.
@@ -317,11 +317,11 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 
 * [Keyboard](https://github.com/Mottie/Keyboard) ⭐ 1,801 | 🐛 112 | 🌐 JavaScript | 📅 2022-08-24 - Virtual Keyboard using jQuery \~ <https://mottie.github.io/Keyboard/>.
 * [Keyboard layout editor](https://github.com/ijprest/keyboard-layout-editor) ⭐ 1,529 | 🐛 185 | 🌐 JavaScript | 📅 2024-09-17 - Keyboard Layout Editor <http://www.keyboard-layout-editor.com>
-* [Keyman](https://github.com/keymanapp/keyman) ⭐ 551 | 🐛 1,204 | 🌐 Pascal | 📅 2026-12-01 - Keyman cross platform input methods. Keyman makes it possible for you to type in over 1,000 languages on Windows, iPhone, iPad, Android tablets and phones, and even instantly in your web browser. [Website](https://keyman.com/).
+* [Keyman](https://github.com/keymanapp/keyman) ⭐ 551 | 🐛 1,201 | 🌐 Pascal | 📅 2026-12-02 - Keyman cross platform input methods. Keyman makes it possible for you to type in over 1,000 languages on Windows, iPhone, iPad, Android tablets and phones, and even instantly in your web browser. [Website](https://keyman.com/).
 * [keyboardlayouteditor](https://github.com/simos/keyboardlayouteditor) ⭐ 256 | 🐛 39 | 🌐 Python | 📅 2022-06-17 - Keyboard Layout Editor <https://code.google.com/archive/p/keyboardlayouteditor/>.
-* [Keyboards](https://github.com/keymanapp/keyboards) ⭐ 213 | 🐛 50 | 🌐 HTML | 📅 2026-11-30 - Open Source Keyman keyboards.
+* [Keyboards](https://github.com/keymanapp/keyboards) ⭐ 213 | 🐛 48 | 🌐 HTML | 📅 2026-12-02 - Open Source Keyman keyboards.
 * [jQuery.IME](https://github.com/wikimedia/jquery.ime) ⭐ 192 | 🐛 69 | 🌐 JavaScript | 📅 2026-11-30 - jQuery Input Method Editor used on Wikipedia
-* [kbdgen](https://github.com/divvun/kbdgen) ⭐ 25 | 🐛 16 | 🌐 Rust | 📅 2026-11-19 - Generate keyboards and keyboard layouts for Windows, macOS, X11, iOS, Android and Chrome, from a single, simple yaml file. Also registers languages unknown to Windows, so that after installation, there is a correct and robust association between the designated BCP 47 code (including full support for ISO 639-3) and installed language tools such as keyboards, spelling checkers and other tools.
+* [kbdgen](https://github.com/divvun/kbdgen) ⭐ 25 | 🐛 16 | 🌐 Rust | 📅 2026-12-01 - Generate keyboards and keyboard layouts for Windows, macOS, X11, iOS, Android and Chrome, from a single, simple yaml file. Also registers languages unknown to Windows, so that after installation, there is a correct and robust association between the designated BCP 47 code (including full support for ISO 639-3) and installed language tools such as keyboards, spelling checkers and other tools.
 * [lipika-ime](https://github.com/ratreya/lipika-ime) - Input Method Engine (IME) for Mac OS X with built-in support for all Indic Languages.
 * [XKeyboardConfig](https://www.freedesktop.org/wiki/Software/XKeyboardConfig/) - The non-arch keyboard configuration database for X Window. The goal is to provide the consistent, well-structured, frequently released open source of X keyboard configuration data for X Window System implementations (free, open source and commercial). The project is targeted to XKB-based systems.
 
@@ -360,7 +360,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 
 * [dejavu](https://github.com/worldveil/dejavu) ⭐ 6,793 | 🐛 133 | 🌐 Python | 📅 2024-04-22 - Audio fingerprinting and recognition in Python.
 * [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) ⭐ 6,273 | 🐛 205 | 🌐 Python | 📅 2026-10-09 - Python Audio Analysis Library: Feature Extraction, Classification, Segmentation and Applications.
-* [pocketsphinx](https://github.com/cmusphinx/pocketsphinx) ⭐ 4,356 | 🐛 44 | 🌐 C | 📅 2026-10-13 - PocketSphinx is a lightweight speech recognition engine, specifically tuned for handheld and mobile devices, though it works equally well on the desktop.
+* [pocketsphinx](https://github.com/cmusphinx/pocketsphinx) ⭐ 4,355 | 🐛 44 | 🌐 C | 📅 2026-10-13 - PocketSphinx is a lightweight speech recognition engine, specifically tuned for handheld and mobile devices, though it works equally well on the desktop.
 * [Montreal-Forced-Aligner](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) ⭐ 1,923 | 🐛 293 | 🌐 Python | 📅 2026-11-25 - Python interface for forced text/speech alignment.
 * [pocketsphinx.js](https://github.com/syl22-00/pocketsphinx.js) ⭐ 1,508 | 🐛 69 | 🌐 JavaScript | 📅 2020-04-05 - Speech recognition in JavaScript.
 * [sphinx4](https://github.com/cmusphinx/sphinx4) ⭐ 1,439 | 🐛 29 | 🌐 Java | 📅 2022-10-18 - Pure Java speech recognition library.
@@ -401,14 +401,14 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 ## Text-to-Speech (TTS)
 
 * [MARY TTS](https://github.com/marytts/marytts) ⭐ 2,580 | 🐛 134 | 🌐 Java | 📅 2025-01-17 - MARY TTS -- an open-source, multilingual text-to-speech synthesis system written in pure java <http://mary.dfki.de>.
-* [Indic-TTS](https://github.com/AI4Bharat/Indic-TTS) ⭐ 432 | 🐛 45 | 🌐 Jupyter Notebook | 📅 2024-11-08 - Open-source text-to-speech models for 13 Indian languages including Assamese, Bengali, Hindi, Kannada, Malayalam, Tamil, and Telugu.
+* [Indic-TTS](https://github.com/AI4Bharat/Indic-TTS) ⭐ 434 | 🐛 45 | 🌐 Jupyter Notebook | 📅 2024-11-08 - Open-source text-to-speech models for 13 Indian languages including Assamese, Bengali, Hindi, Kannada, Malayalam, Tamil, and Telugu.
 * [espeak](http://espeak.sourceforge.net/) - eSpeak is a compact open source software speech synthesizer for English and other languages, for Linux and Windows. <http://espeak.sourceforge.net>.
 * [Festival Text to Speech](http://www.festvox.org/festival/) - A general multi-lingual speech synthesis system.
 * [Ossian](https://web.archive.org/web/20200221010523/http://homepages.inf.ed.ac.uk/owatts/ossian/html/index.html) - Ossian is a collection of Python code for building text-to-speech (TTS) systems, with an emphasis on easing research into building TTS systems with minimal expert supervision. **\[archived]**
 
 ## Automatic Speech Recognition (ASR)
 
-* [kaldi](https://github.com/kaldi-asr/kaldi) ⭐ 15,519 | 🐛 262 | 🌐 Shell | 📅 2025-09-22 - This is now the official location of the Kaldi project.
+* [kaldi](https://github.com/kaldi-asr/kaldi) ⭐ 15,520 | 🐛 262 | 🌐 Shell | 📅 2025-09-22 - This is now the official location of the Kaldi project.
 * [Elpis](https://github.com/CoEDL/elpis) ⭐ 163 | 🐛 77 | 🌐 Python | 📅 2024-06-02 - Elpis is software for creating speech recognition models and applying them to the transcription of audio. As of 2022, it gives access to Kaldi and Huggingface Transformers.
 * [Persephone](https://github.com/persephone-tools/persephone) ⭐ 160 | 🐛 91 | 🌐 Python | 📅 2023-04-18 - Persephone aims to make state-of-the-art phonemic transcription accessible to people involved in language documentation, who have a training corpus of about one to four hours of transcribed speech. As of 2022, Persephone is superseded by Elpis.
 
@@ -422,7 +422,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 
 ## Experimentation
 
-* [OpenSesame](https://github.com/smathot/OpenSesame) ⭐ 285 | 🐛 89 | 🌐 Python | 📅 2026-12-01 - Graphical experiment builder for the social sciences.
+* [OpenSesame](https://github.com/smathot/OpenSesame) ⭐ 285 | 🐛 86 | 🌐 Python | 📅 2026-12-01 - Graphical experiment builder for the social sciences.
 * [experigen](https://github.com/tlozoot/experigen) ⭐ 36 | 🐛 3 | 🌐 HTML | 📅 2020-08-18 - A framework for creating linguistic experiments.
 * [PsychScript](https://github.com/EoinTravers/PsychScript) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2014-11-17 - A HTML5/Javascript library for running behavioural experiments online.
 * [GamifyPsycholinguisticsExperiments](https://github.com/FieldDB/GamifyPsycholinguisticsExperiments) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2012-05-10 - A simple node server to gamify linguistics experiments, runs offline on a laptop for small scale experiements and online on a server for large scale experiments. Data is sent to a Google spreadsheet. (*Fork* of a dormant project).
@@ -431,7 +431,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 
 ## Flashcards
 
-* [Anki](https://github.com/dae/anki) ⭐ 33,150 | 🐛 621 | 🌐 Rust | 📅 2026-11-30 - Anki is a program to make and share flaschard decks (including audio) for any language or writing system. <https://apps.ankiweb.net/>.
+* [Anki](https://github.com/dae/anki) ⭐ 33,181 | 🐛 622 | 🌐 Rust | 📅 2026-12-02 - Anki is a program to make and share flaschard decks (including audio) for any language or writing system. <https://apps.ankiweb.net/>.
 * [awesome-anki](https://github.com/tianshanghong/awesome-anki) ⭐ 2,128 | 🐛 32 | 📅 2026-01-02 - A curated list of awesome Anki add-ons, decks and resources.
 * [VocabLift](https://github.com/somelinguist/VocabLift) ⭐ 3 | 🐛 3 | 🌐 JavaScript | 📅 2014-06-27 - Language-learning tool that uses vocabulary from LIFT-format dictionaries produced by programs such as Fieldworks Language Explorer and WeSay.
 
@@ -704,8 +704,8 @@ For each language, we include the [ISO 639-3 code](https://en.wikipedia.org/wiki
 
 #### Internationalization and Localization (i18n/l10n)
 
-* [moment/moment](https://github.com/moment/moment) ⭐ 47,867 | 🐛 75 | 🌐 JavaScript | 📅 2026-10-08 - A lightweight date library (JavaScript).
-* [wenzhixin/bootstrap-table](https://github.com/wenzhixin/bootstrap-table) ⭐ 11,807 | 🐛 184 | 🌐 JavaScript | 📅 2026-12-01 - Bootstrap table with extra features. l10n by [@Lotuashvili](https://github.com/Lotuashvili) and [@Stichoza](https://github.com/Stichoza).
+* [moment/moment](https://github.com/moment/moment) ⭐ 47,865 | 🐛 76 | 🌐 JavaScript | 📅 2026-10-08 - A lightweight date library (JavaScript).
+* [wenzhixin/bootstrap-table](https://github.com/wenzhixin/bootstrap-table) ⭐ 11,808 | 🐛 185 | 🌐 JavaScript | 📅 2026-12-02 - Bootstrap table with extra features. l10n by [@Lotuashvili](https://github.com/Lotuashvili) and [@Stichoza](https://github.com/Stichoza).
 * [ioseb/geokbd](https://github.com/ioseb/geokbd) ⭐ 58 | 🐛 1 | 🌐 JavaScript | 📅 2009-11-29 - Georgian keyboard library (JavaScript).
 * [Landish/Laravel-Ka](https://github.com/Landish/Laravel-KA) ⚠️ Archived - [Laravel](https://laravel.com/) Georgian Language Pack.
 * [Stichoza/money-num-to-string](https://github.com/Stichoza/money-num-to-string) ⭐ 7 | 🐛 0 | 🌐 PHP | 📅 2024-01-04 - Convert a number/money to localized string (PHP, JavaScript).
@@ -925,4 +925,4 @@ This work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 Inter
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
